@@ -1,0 +1,7 @@
+/* Archivo raíz de estilos.
+   Desde aquí se importan los CSS por responsabilidad. */
+@import url("./base.css");
+@import url("./layout.css");
+@import url("./components.css");
+@import url("./animations.css");
+@import url("./responsive.css");

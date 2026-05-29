@@ -1,0 +1,112 @@
+<section id="construccion" class="content-section alt-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="eyebrow">PDF 2</p>
+            <h2>Diseño y construcción del software Alerta Mujer</h2>
+            <p>El documento define el propósito, arquitectura, módulos, actores, reglas de negocio, seguridad y consideraciones para implementar la aplicación.</p>
+        </div>
+
+        <div class="feature-band">
+            <div>
+                <h3>Objetivo del sistema</h3>
+                <p>Alerta Mujer busca mejorar la seguridad de las mujeres mediante una aplicación móvil que envía alertas de emergencia con ubicación en tiempo real a contactos de confianza.</p>
+            </div>
+            <div>
+                <h3>Usuarios principales</h3>
+                <p>La plataforma contempla tres actores: usuaria, contacto de confianza y administrador, cada uno con funciones claras dentro del flujo de emergencia.</p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <article class="module-card">
+                    <i class="bi bi-shield-lock"></i>
+                    <h3>Módulo de seguridad</h3>
+                    <p>Gestiona registro, inicio de sesión, recuperación de contraseña, cambio de correo y acceso seguro.</p>
+                </article>
+            </div>
+            <div class="col-lg-4">
+                <article class="module-card">
+                    <i class="bi bi-person-lines-fill"></i>
+                    <h3>Módulo de usuario</h3>
+                    <p>Permite visualizar el perfil, modificar datos personales y actualizar información de la cuenta.</p>
+                </article>
+            </div>
+            <div class="col-lg-4">
+                <article class="module-card">
+                    <i class="bi bi-bell"></i>
+                    <h3>Uso de la aplicación</h3>
+                    <p>Concentra las acciones principales: activar alertas, usar herramientas de seguridad y acceder a funciones disponibles.</p>
+                </article>
+            </div>
+            <div class="col-lg-4">
+                <article class="module-card">
+                    <i class="bi bi-person-gear"></i>
+                    <h3>Módulo administrativo</h3>
+                    <p>Sirve para gestionar usuarios, supervisar registros y administrar información general del sistema.</p>
+                </article>
+            </div>
+            <div class="col-lg-4">
+                <article class="module-card">
+                    <i class="bi bi-cloud-check"></i>
+                    <h3>Arquitectura</h3>
+                    <p>Usa modelo cliente-servidor con app móvil, API REST, backend, sistema de notificaciones y base de datos.</p>
+                </article>
+            </div>
+            <div class="col-lg-4">
+                <article class="module-card">
+                    <i class="bi bi-map"></i>
+                    <h3>Datos y ubicación</h3>
+                    <p>Almacena usuarias, contactos, historial de alertas y configuración. La comunicación se realiza por HTTPS.</p>
+                </article>
+            </div>
+        </div>
+
+        <div class="analysis-grid">
+            <article>
+                <h3>Reglas de negocio</h3>
+                <ul>
+                    <li>La usuaria debe registrarse para usar la aplicación.</li>
+                    <li>El correo no puede repetirse en el sistema.</li>
+                    <li>Debe existir al menos un contacto de confianza para enviar alertas.</li>
+                    <li>Al activar una alerta se envía notificación y ubicación.</li>
+                    <li>El administrador puede gestionar usuarios registrados.</li>
+                </ul>
+            </article>
+            <article>
+                <h3>Seguridad y técnica</h3>
+                <ul>
+                    <li>Cifrado de contraseñas y autenticación con credenciales válidas.</li>
+                    <li>Comunicación segura por HTTPS.</li>
+                    <li>Bloqueo temporal por intentos fallidos.</li>
+                    <li>Control de permisos de ubicación.</li>
+                    <li>Compatibilidad con Android 8 o superior.</li>
+                </ul>
+            </article>
+        </div>
+
+        <div class="link-callout">
+            <i class="bi bi-link-45deg"></i>
+            <div>
+                <h3>Enlace incluido en el PDF</h3>
+                <p>Diseño de base de datos:</p>
+                <a href="https://drive.google.com/file/d/1QZ146msAxN47wHDR9HdDsV9KhNwzSqJ/view?usp=sharing" target="_blank" rel="noopener">
+                    Abrir archivo en Google Drive
+                </a>
+            </div>
+        </div>
+
+        <div class="source-block">
+            <div class="source-header">
+                <div>
+                    <p class="eyebrow">Fuente literal</p>
+                    <h3>PDF original consultado: Diseño_Construcción del software_Alerta Mujer.pdf</h3>
+                </div>
+                <a class="btn btn-outline-light" href="docs/Diseño_Construcción del software_Alerta Mujer.pdf" target="_blank" rel="noopener">
+                    <i class="bi bi-file-earmark-pdf"></i> Abrir PDF
+                </a>
+            </div>
+            <iframe title="PDF diseño y construcción" src="docs/Diseño_Construcción del software_Alerta Mujer.pdf"></iframe>
+        </div>
+    </div>
+</section>

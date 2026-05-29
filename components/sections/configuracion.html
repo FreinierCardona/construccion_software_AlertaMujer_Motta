@@ -1,0 +1,84 @@
+<section id="configuracion" class="content-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="eyebrow">PDF 1</p>
+            <h2>Configuración de herramientas de desarrollo</h2>
+            <p>Este documento explica el entorno técnico necesario para desarrollar la solución Alerta Mujer en móvil, backend, frontend, base de datos, pruebas y despliegue.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <article class="info-panel">
+                    <h3><i class="bi bi-phone"></i> Desarrollo mobile</h3>
+                    <p><strong>Android Studio</strong> se define como el IDE oficial para Android. Permite usar emulador, GPS, cámara, sensores e integración con Firebase.</p>
+                    <p><strong>Kotlin</strong> se usa por su seguridad, rendimiento y soporte oficial de Google. Es adecuado para una aplicación crítica de alertas.</p>
+                </article>
+            </div>
+            <div class="col-lg-6">
+                <article class="info-panel">
+                    <h3><i class="bi bi-server"></i> Backend y API</h3>
+                    <p><strong>Java</strong> aporta estabilidad y seguridad. <strong>Spring Boot</strong> permite crear API REST con arquitectura por capas: controller, service y repository.</p>
+                    <p>El backend integra JWT, WebSocket y PostgreSQL para autenticación, tiempo real y persistencia de datos.</p>
+                </article>
+            </div>
+            <div class="col-lg-6">
+                <article class="info-panel">
+                    <h3><i class="bi bi-window-sidebar"></i> Frontend administrativo</h3>
+                    <p><strong>Visual Studio Code</strong> es el editor base por ser ligero y extensible. <strong>React</strong> permite una interfaz dinámica para monitoreo de alertas.</p>
+                    <p><strong>JavaScript</strong> funciona como lenguaje principal del cliente web.</p>
+                </article>
+            </div>
+            <div class="col-lg-6">
+                <article class="info-panel">
+                    <h3><i class="bi bi-database"></i> Datos e integraciones</h3>
+                    <p><strong>PostgreSQL</strong> y <strong>pgAdmin 4</strong> se usan para almacenar y administrar usuarios, contactos y alertas.</p>
+                    <p>Las integraciones clave son Firebase Cloud Messaging, Google Maps API, WebSocket y JWT.</p>
+                </article>
+            </div>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <span>01</span>
+                <div>
+                    <h4>Preparar VS Code</h4>
+                    <p>Instalar extensiones para Java, Spring Boot, React, PostgreSQL, Thunder Client y Docker. Activar Auto Save y configurar formato con Google Style y Prettier.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span>02</span>
+                <div>
+                    <h4>Configurar backend</h4>
+                    <p>Instalar JDK 17, crear proyecto con Spring Initializr y probar un endpoint <code>/test</code> que confirme que el backend funciona.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span>03</span>
+                <div>
+                    <h4>Configurar frontend, móvil y datos</h4>
+                    <p>Crear frontend con Vite, proyecto Android en Kotlin, base de datos <code>alerta_mujer</code>, tabla de prueba y contenedor Docker para PostgreSQL.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span>04</span>
+                <div>
+                    <h4>Activar servicios críticos</h4>
+                    <p>Configurar FCM, Google Maps API, JWT, repositorio en GitHub y prueba de API con Thunder Client usando <code>http://localhost:8080/test</code>.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="source-block">
+            <div class="source-header">
+                <div>
+                    <p class="eyebrow">Fuente literal</p>
+                    <h3>PDF original consultado: configuracion_de_herramientas_de_desarrollo.pdf</h3>
+                </div>
+                <a class="btn btn-outline-light" href="docs/configuracion_de_herramientas_de_desarrollo.pdf" target="_blank" rel="noopener">
+                    <i class="bi bi-file-earmark-pdf"></i> Abrir PDF
+                </a>
+            </div>
+            <iframe title="PDF configuración de herramientas" src="docs/configuracion_de_herramientas_de_desarrollo.pdf"></iframe>
+        </div>
+    </div>
+</section>

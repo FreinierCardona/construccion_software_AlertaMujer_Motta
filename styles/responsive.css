@@ -1,0 +1,36 @@
+@media (max-width: 991px) {
+    .feature-band,
+    .analysis-grid,
+    .tool-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .source-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 56px 0 38px;
+    }
+
+    .content-section {
+        padding: 56px 0;
+    }
+
+    .timeline-item,
+    .link-callout,
+    .recommendation {
+        flex-direction: column;
+    }
+
+    .source-block {
+        padding: 16px;
+    }
+
+    .source-block iframe {
+        height: 460px;
+    }
+}
